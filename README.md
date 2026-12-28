@@ -15,13 +15,13 @@ FSD21_623/
 │   ├── 06-Event-Module/
 │   └── 07-HTTP-Module/
 ├── Assignments/
-    ├── 01-Promises-Async-Await/
-    ├── 02-Product-API/
-    ├── 03-Portfolio-Express/
-    ├── 04-React-Express/
-    ├── 05-Campus-Help-Desk/
-    ├── 06-Notes-App/
-    └── Extra-Bouncing-Ball/
+│   ├── 01-Promises-Async-Await/
+│   ├── 02-Product-API/
+│   ├── 03-Portfolio-Express/
+│   ├── 04-React-Express/
+│   ├── 05-Campus-Help-Desk/
+│   ├── 06-Notes-App/
+│   └── Extra-Bouncing-Ball/
 └── Experiments/
     ├── 01-events/ through 09-students-rest-api/
     ├── 10-github-delivery/
