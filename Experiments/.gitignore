@@ -1,0 +1,4 @@
+node_modules/
+.env
+*.log
+02-file-system/data/
