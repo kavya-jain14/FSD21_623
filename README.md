@@ -23,7 +23,15 @@ FSD21_623/
 │   ├── 06-Notes-App/
 │   └── Extra-Bouncing-Ball/
 └── Experiments/
-    ├── 01-events/ through 09-students-rest-api/
+    ├── 01-events/
+    ├── 02-file-system/
+    ├── 03-http-server/
+    ├── 04-graphql/
+    ├── 05-http-routes/
+    ├── 06-express-pages/
+    ├── 07-mongodb-setup/
+    ├── 08-mongodb-crud/
+    ├── 09-students-rest-api/
     ├── 10-github-delivery/
     └── README.md
 ```
